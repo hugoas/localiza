@@ -1,0 +1,5 @@
+[2026-05-15T15:43:55.438+0000] {processor.py:161} INFO - Started process (PID=117) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/event_listener.py
+[2026-05-15T15:43:55.439+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/event_listener.py for tasks to queue
+[2026-05-15T15:43:55.440+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:43:55.440+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/event_listener.py
+[2026-05-15T15:43:55.442+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/event_listener.py
+[2026-05-15T15:43:55.459+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/event_listener.py took 0.027 seconds

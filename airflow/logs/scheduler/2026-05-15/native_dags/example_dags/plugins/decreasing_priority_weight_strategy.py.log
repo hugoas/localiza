@@ -1,0 +1,5 @@
+[2026-05-15T15:43:56.815+0000] {processor.py:161} INFO - Started process (PID=118) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/decreasing_priority_weight_strategy.py
+[2026-05-15T15:43:56.816+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/decreasing_priority_weight_strategy.py for tasks to queue
+[2026-05-15T15:43:56.817+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:43:56.816+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/decreasing_priority_weight_strategy.py
+[2026-05-15T15:43:56.820+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/decreasing_priority_weight_strategy.py
+[2026-05-15T15:43:56.860+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/decreasing_priority_weight_strategy.py took 0.054 seconds

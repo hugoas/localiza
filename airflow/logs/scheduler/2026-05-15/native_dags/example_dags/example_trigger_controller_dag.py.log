@@ -1,0 +1,14 @@
+[2026-05-15T15:43:18.749+0000] {processor.py:161} INFO - Started process (PID=81) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py
+[2026-05-15T15:43:18.750+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py for tasks to queue
+[2026-05-15T15:43:18.751+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:43:18.751+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py
+[2026-05-15T15:43:18.762+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_controller_dag' retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py
+[2026-05-15T15:43:18.873+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:43:18.873+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-15T15:43:18.895+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:43:18.895+0000] {dag.py:3954} INFO - Setting next_dagrun for example_trigger_controller_dag to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2026-05-15T15:43:18.958+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py took 0.219 seconds
+[2026-05-15T15:44:25.004+0000] {processor.py:161} INFO - Started process (PID=141) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py
+[2026-05-15T15:44:25.005+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py for tasks to queue
+[2026-05-15T15:44:25.007+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:44:25.006+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py
+[2026-05-15T15:44:25.012+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_controller_dag' retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py
+[2026-05-15T15:44:25.040+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:44:25.040+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-15T15:44:25.071+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:44:25.071+0000] {dag.py:3954} INFO - Setting next_dagrun for example_trigger_controller_dag to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2026-05-15T15:44:25.411+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_trigger_controller_dag.py took 0.414 seconds
