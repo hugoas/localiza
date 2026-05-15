@@ -22,3 +22,11 @@
 [2026-05-15T16:02:05.425+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:05.425+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2026-05-15T16:02:05.451+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:05.451+0000] {dag.py:3954} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
 [2026-05-15T16:02:05.540+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.166 seconds
+[2026-05-15T16:03:20.237+0000] {processor.py:161} INFO - Started process (PID=138) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-05-15T16:03:20.239+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-05-15T16:03:20.240+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:20.239+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-05-15T16:03:20.248+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:20.248+0000] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-05-15T16:03:20.249+0000] {processor.py:840} INFO - DAG(s) 'example_python_decorator' retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-05-15T16:03:20.350+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:20.350+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-15T16:03:20.363+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:20.363+0000] {dag.py:3954} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-05-15T16:03:20.493+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.263 seconds

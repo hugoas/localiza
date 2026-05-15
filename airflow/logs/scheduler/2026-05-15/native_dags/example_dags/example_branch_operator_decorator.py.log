@@ -13,3 +13,8 @@
 [2026-05-15T16:02:21.678+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:21.677+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py
 [2026-05-15T16:02:21.683+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py
 [2026-05-15T16:02:21.711+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.070 seconds
+[2026-05-15T16:03:34.196+0000] {processor.py:161} INFO - Started process (PID=149) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-05-15T16:03:34.198+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py for tasks to queue
+[2026-05-15T16:03:34.199+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:34.199+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-05-15T16:03:34.204+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-05-15T16:03:34.237+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.051 seconds
