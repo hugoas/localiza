@@ -3,3 +3,8 @@
 [2026-05-15T15:43:52.519+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:43:52.519+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py
 [2026-05-15T15:43:53.109+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py
 [2026-05-15T15:43:53.158+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py took 0.649 seconds
+[2026-05-15T16:02:54.148+0000] {processor.py:161} INFO - Started process (PID=113) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py
+[2026-05-15T16:02:54.161+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2026-05-15T16:02:54.172+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:54.167+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py
+[2026-05-15T16:02:55.948+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py
+[2026-05-15T16:02:56.009+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/plugins/workday.py took 2.189 seconds

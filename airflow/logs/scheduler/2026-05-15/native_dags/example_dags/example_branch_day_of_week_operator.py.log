@@ -12,3 +12,17 @@
 [2026-05-15T15:44:10.269+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:44:10.269+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2026-05-15T15:44:10.289+0000] {logging_mixin.py:188} INFO - [2026-05-15T15:44:10.289+0000] {dag.py:3954} INFO - Setting next_dagrun for example_weekday_branch_operator to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
 [2026-05-15T15:44:10.342+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py took 0.193 seconds
+[2026-05-15T16:02:02.519+0000] {processor.py:161} INFO - Started process (PID=76) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-05-15T16:02:02.521+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py for tasks to queue
+[2026-05-15T16:02:02.523+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:02.522+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-05-15T16:02:02.534+0000] {processor.py:840} INFO - DAG(s) 'example_weekday_branch_operator' retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-05-15T16:02:02.551+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:02.550+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-15T16:02:02.584+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:02.584+0000] {dag.py:3954} INFO - Setting next_dagrun for example_weekday_branch_operator to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-15T16:02:02.657+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py took 0.147 seconds
+[2026-05-15T16:03:17.954+0000] {processor.py:161} INFO - Started process (PID=136) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-05-15T16:03:17.955+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py for tasks to queue
+[2026-05-15T16:03:17.956+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:17.956+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-05-15T16:03:17.963+0000] {processor.py:840} INFO - DAG(s) 'example_weekday_branch_operator' retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-05-15T16:03:18.065+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:18.065+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-15T16:03:18.088+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:18.088+0000] {dag.py:3954} INFO - Setting next_dagrun for example_weekday_branch_operator to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-15T16:03:18.159+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py took 0.214 seconds
