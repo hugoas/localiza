@@ -30,3 +30,11 @@
 [2026-05-15T16:03:24.416+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:24.416+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
 [2026-05-15T16:03:24.429+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:24.428+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
 [2026-05-15T16:03:24.595+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.316 seconds
+[2026-05-15T16:04:37.005+0000] {processor.py:161} INFO - Started process (PID=207) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2026-05-15T16:04:37.006+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2026-05-15T16:04:37.007+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:04:37.007+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2026-05-15T16:04:37.014+0000] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_parent', 'example_external_task_marker_child' retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2026-05-15T16:04:37.065+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:04:37.065+0000] {dag.py:3096} INFO - Sync 2 DAGs
+[2026-05-15T16:04:37.088+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:04:37.087+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2026-05-15T16:04:37.097+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:04:37.097+0000] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2026-05-15T16:04:37.232+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.235 seconds

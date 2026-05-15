@@ -8,3 +8,8 @@
 [2026-05-15T16:02:34.847+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:02:34.846+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
 [2026-05-15T16:02:34.851+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
 [2026-05-15T16:02:34.876+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.040 seconds
+[2026-05-15T16:03:57.780+0000] {processor.py:161} INFO - Started process (PID=168) to work on /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-05-15T16:03:57.781+0000] {processor.py:830} INFO - Processing file /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-05-15T16:03:57.783+0000] {logging_mixin.py:188} INFO - [2026-05-15T16:03:57.782+0000] {dagbag.py:545} INFO - Filling up the DagBag from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-05-15T16:03:57.788+0000] {processor.py:842} WARNING - No viable dags retrieved from /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-05-15T16:03:57.824+0000] {processor.py:183} INFO - Processing /usr/local/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.052 seconds
