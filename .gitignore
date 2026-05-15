@@ -10,7 +10,7 @@ metastore_db/
 data/bronze/
 data/silver/
 data/gold/
-data/raw/df_fraud_credit.csv
+data/raw/
 
 # Python
 __pycache__/
